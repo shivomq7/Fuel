@@ -1,0 +1,6 @@
+{
+  "name": "Smart Fuel Tracker",
+  "description": "एक रीयल-टाइम स्मार्ट फ़्यूल ट्रैकर और फ्लीट एफिशिएंसी कैलकुलेटर जो माइलेज, कुल ईंधन और बचे हुए स्टॉक की सटीक गणना करता है।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
